@@ -1,0 +1,207 @@
+/* Main Container */
+.terms-container {
+  max-width: 1200px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background-color: #f8fafc;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #334155;
+  border: 1px solid #e2e8f0;
+}
+
+/* Return Button */
+.terms-return-btn {
+  margin-bottom: 2rem;
+}
+
+.terms-back-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1.5rem;
+  background-color: #1e293b;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.terms-back-button:hover {
+  background-color: #0f172a;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+.terms-btn-icon {
+  font-size: 1rem;
+}
+
+/* Header Section */
+.terms-header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.terms-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #1e293b;
+  margin-bottom: 0.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.terms-title-icon {
+  color: #3b82f6;
+}
+
+.terms-update-date {
+  font-size: 1.1rem;
+  color: #64748b;
+  font-style: italic;
+}
+
+/* Section Cards */
+.terms-section-card {
+  margin-bottom: 2rem;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.terms-section-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.terms-card-header {
+  padding: 1.25rem 1.5rem;
+  background: linear-gradient(135deg, #3b82f6 0%, #1d4ed8 100%);
+  color: white;
+}
+
+.responsibilities-card .terms-card-header {
+  background: linear-gradient(135deg, #10b981 0%, #047857 100%);
+}
+
+.ip-card .terms-card-header {
+  background: linear-gradient(135deg, #6366f1 0%, #4f46e5 100%);
+}
+
+.disclaimer-card .terms-card-header {
+  background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
+}
+
+.general-card .terms-card-header {
+  background: linear-gradient(135deg, #64748b 0%, #475569 100%);
+}
+
+.terms-section-title {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.terms-section-icon {
+  font-size: 1.25rem;
+}
+
+.terms-card-body {
+  padding: 1.5rem;
+  background-color: white;
+}
+
+.terms-subsection-title {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #1e293b;
+  margin-top: 1.5rem;
+  margin-bottom: 0.75rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 2px solid #e2e8f0;
+}
+
+.terms-card-body p {
+  line-height: 1.7;
+  margin-bottom: 1rem;
+  color: #475569;
+}
+
+/* Lists */
+.terms-list {
+  list-style-type: none;
+  padding-left: 0;
+  margin: 1rem 0;
+}
+
+.terms-list-item {
+  padding: 0.75rem 1rem;
+  margin-bottom: 0.5rem;
+  background-color: #f1f5f9;
+  border-left: 4px solid #3b82f6;
+  border-radius: 4px;
+  position: relative;
+  padding-left: 2rem;
+}
+
+.terms-list-item::before {
+  content: "•";
+  color: #3b82f6;
+  font-weight: bold;
+  position: absolute;
+  left: 1rem;
+}
+
+/* Contact Link */
+.terms-contact-link {
+  color: #3b82f6;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+
+.terms-contact-link:hover {
+  color: #1d4ed8;
+  text-decoration: underline;
+}
+
+/* Acknowledgement */
+.terms-acknowledgement {
+  padding: 1.5rem;
+  background-color: #dbeafe;
+  border-radius: 8px;
+  margin-top: 2rem;
+  text-align: center;
+  font-weight: 500;
+  color: #1e40af;
+  border-left: 5px solid #3b82f6;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .terms-container {
+    padding: 1.5rem;
+    margin: 1rem;
+  }
+  
+  .terms-title {
+    font-size: 2rem;
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+  
+  .terms-section-title {
+    font-size: 1.3rem;
+  }
+}

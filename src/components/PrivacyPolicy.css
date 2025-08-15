@@ -1,0 +1,159 @@
+/* PrivacyPolicy.css */
+.privacy-container {
+  max-width: 1200px;
+  margin: 3rem auto;
+  padding: 0 2rem;
+  color: #333;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+}
+
+.privacy-header {
+  text-align: center;
+  margin-bottom: 3rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 2px solid #e67e22;
+}
+
+.privacy-header h1 {
+  color: #1a3e72;
+  font-size: 2.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.policy-icon {
+  color: #e67e22;
+  font-size: 2.2rem;
+}
+
+.last-updated {
+  color: #666;
+  font-style: italic;
+  margin-top: 0.5rem;
+}
+
+.privacy-content {
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+  padding: 2.5rem;
+}
+
+.policy-section {
+  margin-bottom: 3rem;
+}
+
+.section-header {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid #eee;
+}
+
+.section-header h2 {
+  color: #1a3e72;
+  font-size: 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+}
+
+.section-icon {
+  color: #e67e22;
+  font-size: 1.3rem;
+}
+
+.policy-list {
+  margin: 1rem 0 1.5rem 1.5rem;
+  padding: 0;
+}
+
+.policy-list li {
+  margin-bottom: 0.8rem;
+  position: relative;
+  padding-left: 1.5rem;
+}
+
+.policy-list li::before {
+  content: "•";
+  color: #e67e22;
+  font-weight: bold;
+  position: absolute;
+  left: 0;
+}
+
+.contact-section {
+  background-color: #f8f9fa;
+  padding: 1.5rem;
+  border-radius: 8px;
+  margin-top: 3rem;
+}
+
+.contact-section h3 {
+  color: #1a3e72;
+  margin-bottom: 1rem;
+}
+
+.contact-methods {
+  list-style: none;
+  padding: 0;
+  margin: 1rem 0;
+}
+
+.contact-methods li {
+  margin-bottom: 0.8rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.contact-methods a {
+  color: #1a3e72;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.contact-methods a:hover {
+  color: #e67e22;
+  text-decoration: underline;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .privacy-container {
+    padding: 0 1.5rem;
+  }
+  
+  .privacy-header h1 {
+    font-size: 2rem;
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+  
+  .privacy-content {
+    padding: 1.5rem;
+  }
+  
+  .section-header h2 {
+    font-size: 1.3rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .privacy-container {
+    padding: 0 1rem;
+  }
+  
+  .privacy-header h1 {
+    font-size: 1.8rem;
+  }
+  
+  .policy-list li {
+    padding-left: 1rem;
+  }
+}
